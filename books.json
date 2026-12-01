@@ -1,72 +1,52 @@
 ﻿[
   {
-    "title_ru": "Натюрморты",
-    "title_en": "Still Life",
-    "cover": "natyurmorty.jpg",
-    "inside": "natyurmorty2.jpg",
-    "description_ru": "20 натюрмортов, PDF, с объяснением терминов. Возраст: 7+",
-    "description_en": "20 still lifes, PDF, includes explanation of terms. Age: 7+",
-    "price": "5$",
-    "link": "https://t.me/raskraskimazitovaart"
+    "title_ru": "Слива («Этнофрукты»)",
+    "title_en": "Plum (Ethno-fruits)",
+    "cover": "sliva-day.jpg",
+    "inside": "sliva-interior.jpg",
+    "description_ru": "Холст 35×75 см • Акрил, текстурная паста. Символ стойкости, обновления и здоровья.",
+    "description_en": "Canvas 35x75 cm • Acrylic, texture paste. Symbol of resilience and health.",
+    "price": "Запрос цены",
+    "link": "https://t.me/mazitovaart"
   },
   {
-    "title_ru": "Котики",
-    "title_en": "Cats",
-    "cover": "kotiki.jpg",
-    "inside": "kotiki2.jpg",
-    "description_ru": "19 авторских картинок. Возраст: 5+",
-    "description_en": "19 unique illustrations. Age: 5+",
-    "price": "5$",
-    "link": "https://t.me/raskraskimazitovaart"
+    "title_ru": "Алмалар («Этножемиштер»)",
+    "title_en": "Apples (Ethno-fruits)",
+    "cover": "alma-day.jpg",
+    "inside": "alma-interior.jpg",
+    "description_ru": "Холст 35×75 см • Акрил, текстурная паста. Изобилие и богатство природы Кыргызстана.",
+    "description_en": "Canvas 35x75 cm • Acrylic, texture paste. Abundance of Kyrgyzstan nature.",
+    "price": "Запрос цены",
+    "link": "https://t.me/mazitovaart"
   },
   {
-    "title_ru": "Эмоции",
-    "title_en": "Emotions",
-    "cover": "emocii.jpg",
-    "inside": "emocii2.jpg",
-    "description_ru": "15 эмоций человека, PDF. Возраст: 9+",
-    "description_en": "15 human emotions, PDF. Age: 9+",
-    "price": "5$",
-    "link": "https://t.me/raskraskimazitovaart"
+    "title_ru": "Гранаттар («Этнофрукты»)",
+    "title_en": "Pomegranates (Ethno-fruits)",
+    "cover": "granat-day.jpg",
+    "inside": "granat-interior.jpg",
+    "description_ru": "Холст 35×75 см • Акрил, текстурная паста. В темноте светится красивым голубым светом.",
+    "description_en": "Canvas 35x75 cm • Acrylic, texture paste. Glows in the dark with blue light.",
+    "price": "Запрос цены",
+    "link": "https://t.me/mazitovaart"
   },
   {
-    "title_ru": "Бойцы",
-    "title_en": "Fighters",
-    "cover": "boicy.jpg",
-    "inside": "boicy2.jpg",
-    "description_ru": "25 бойцов, похожих на Бравлстарс, PDF. Возраст: 5+",
-    "description_en": "25 fighters, inspired by Brawl Stars, PDF. Age: 5+",
-    "price": "5$",
-    "link": "https://t.me/raskraskimazitovaart"
+    "title_ru": "Сияние Эдельвейса",
+    "title_en": "Edelweiss Glow",
+    "cover": "edelweiss-day.jpg",
+    "inside": "edelweiss-interior.jpg",
+    "description_ru": "Холст 40×50 см • Рельефная техника. Символ чистоты, согревающий душу свечением в темноте.",
+    "description_en": "Canvas 40x50 cm • Relief art. Symbol of purity, glowing softly in the dark.",
+    "price": "Запрос цены",
+    "link": "https://t.me/mazitovaart"
   },
   {
-    "title_ru": "Жанры в искусстве",
-    "title_en": "Art Genres",
-    "cover": "janry v iskusstve.jpg",
-    "inside": "janry v iskusstve2.jpg",
-    "description_ru": "26 картинок + страница с объяснением жанров. Возраст: 7+",
-    "description_en": "26 images + page explaining art genres. Age: 7+",
-    "price": "5$",
-    "link": "https://t.me/raskraskimazitovaart"
-  },
-  {
-    "title_ru": "Still Life (английская версия)",
-    "title_en": "Still Life",
-    "cover": "stilllifes.jpg",
-    "inside": "natyurmorty2.jpg",
-    "description_ru": "20 натюрмортов, PDF, с объяснением терминов. Возраст: 7+",
-    "description_en": "20 still lifes, PDF, includes explanation of terms. Age: 7+",
-    "price": "5$",
-    "link": "https://t.me/raskraskimazitovaart"
-  },
-  {
-    "title_ru": "Cats (английская версия)",
-    "title_en": "Cats",
-    "cover": "Cats.jpg",
-    "inside": "kotiki2.jpg",
-    "description_ru": "19 авторских картинок. Возраст: 5+",
-    "description_en": "19 unique illustrations. Age: 5+",
-    "price": "5$",
-    "link": "https://t.me/raskraskimazitovaart"
+    "title_ru": "Этнозакат / Душа кочевника",
+    "title_en": "Ethno Sunset",
+    "cover": "zakat-day.jpg",
+    "inside": "zakat-relief.jpg",
+    "description_ru": "Холст 60×80 см • Акрил, текстура. Образ гор и птиц в лучах заката с зеленым свечением ночью.",
+    "description_en": "Canvas 60x80 cm • Acrylic, texture. Mountains and birds at sunset with night glow.",
+    "price": "Запрос цены",
+    "link": "https://t.me/mazitovaart"
   }
 ]
