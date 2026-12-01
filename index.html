@@ -130,7 +130,44 @@
     .nav-links { display: none; }
     #hero { padding: 7rem 1.5rem 3rem 1.5rem; }
     .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
-  }
+  }.section {
+            padding: 60px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-size: 30px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 16px;
+        }
+        .portal-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .portal-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+            border: 1px solid #eae5de;
+        }
+        .portal-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+        .portal-card p {
+            color: #666;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
 </style>
 </head>
 <body>
@@ -495,7 +532,29 @@
     </div>
   </div>
 </section>
-
+<!-- Блок «Арт-портал»: Раскраски, книги, проекты -->
+    <section class="section" id="portal">
+        <h2 class="section-title">Арт-портал и проекты / Art Portal & Projects</h2>
+        <p class="section-subtitle">Цифровое творчество, авторские книги и раскраски для вдохновения</p>
+        
+        <div class="portal-grid">
+            <div class="portal-card">
+                <h3>📚 Авторская книга</h3>
+                <p>Увлекательная детская литература, наполненная добром, сказочными образами и глубоким смыслом для всей семьи.</p>
+                <a href="#contacts" class="btn btn-secondary" style="display:inline-block; font-size:14px;">Узнать больше</a>
+            </div>
+            <div class="portal-card">
+                <h3>🎨 Цифровые раскраски</h3>
+                <p>Тематические сборники антистресс-раскрасок («Котики», «Женская красота») для творчества детей и взрослых.</p>
+                <a href="#contacts" class="btn btn-secondary" style="display:inline-block; font-size:14px;">Скачать / Download</a>
+            </div>
+            <div class="portal-card">
+                <h3>✨ Арт-проекты и мастер-классы</h3>
+                <p>Онлайн-сообщество «Нарисуй свою неделю», выездные арт-вечера и регулярные уроки живописи для детей и взрослых.</p>
+                <a href="#contacts" class="btn btn-secondary" style="display:inline-block; font-size:14px;">Присоединиться</a>
+            </div>
+        </div>
+    </section>
 <footer>
   <div class="footer-logo">MazitovaArt</div>
   <div class="footer-links">
