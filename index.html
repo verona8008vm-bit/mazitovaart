@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MazitovaArt - Авторская галерея Вероники Мазитовой</title>
-    <meta name="description" content="Художественная студия Вероники Мазитовой. Авторские рельефные картины в этно-стиле, светящиеся в темноте, и мастер-классы.">
+    <title>MazitovaArt — Авторская галерея Вероники Мазитовой | Ethno Art & Relief Paintings</title>
+    <meta name="description" content="Художественная студия Вероники Мазитовой (Кант/Бишкек). Авторские рельефные картины в этно-стиле, светящиеся в темноте, и цифровые проекты. Original textured and glow-in-the-dark art.">
+    <meta name="keywords" content="MazitovaArt, Вероника Мазитова, картины Кант, этно-живопись, рельефные картины, светящиеся картины, Saatchi Art, Кыргызстан, art gallery">
     <link rel="canonical" href="https://mazitovaartstudio.com/">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -58,11 +59,17 @@
         .thumb-item { width: 100%; height: 60px; object-fit: cover; border: 2px solid transparent; border-radius: 4px; cursor: pointer; transition: 0.2s; }
         .thumb-item:hover, .thumb-item.active { border-color: var(--gold); transform: scale(1.02); }
         
-        .art-title { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--primary); margin-bottom: 8px; }
+        .art-title { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--primary); margin-bottom: 4px; }
+        .art-title-en { font-size: 0.85rem; color: var(--muted); font-style: italic; margin-bottom: 8px; }
         .art-meta { font-size: 0.85rem; color: var(--gold); font-weight: 600; margin-bottom: 8px; }
         .art-desc { font-size: 0.9rem; color: var(--muted); margin-bottom: 20px; line-height: 1.5; }
         .art-footer { display: flex; justify-content: flex-end; border-top: 1px solid var(--border); padding-top: 15px; }
         .btn-sm { padding: 8px 20px; font-size: 0.85rem; }
+
+        /* Контакты */
+        #contacts { padding: 60px 0; background: #ffffff; text-align: center; }
+        #contacts h3 { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--primary); margin-bottom: 15px; }
+        #contacts p { color: var(--muted); margin-bottom: 25px; }
 
         /* Подвал */
         footer { background: var(--primary); color: #fff; padding: 40px 0; text-align: center; }
@@ -82,7 +89,8 @@
             <a href="#" class="nav-brand">MazitovaArt</a>
             <ul class="nav-links">
                 <li><a href="#hero">Главная</a></li>
-                <li><a href="#gallery">Картины</a></li>
+                <li><a href="#gallery">Галерея / Gallery</a></li>
+                <li><a href="#contacts">Контакты</a></li>
             </ul>
         </div>
     </nav>
@@ -90,29 +98,29 @@
     <section id="hero">
         <div class="container hero-grid">
             <div>
-                <p class="section-label">Авторская живопись • Кант / Бишкек</p>
+                <p class="section-label">Авторская живопись • Кант / Бишкек • Kyrgyzstan</p>
                 <h1 class="hero-title">Картины в этно-стиле, которые оживают ночью</h1>
-                <p class="hero-sub">Авторские рельефные картины и портреты с душой. Глубокий смысловой код, хранящий ценности и наследие Кыргызстана.</p>
-                <a href="#gallery" class="btn">Смотреть галерею</a>
+                <p class="hero-sub">Этно-символизм, рельефная текстура и светящиеся элементы. Original textured & glow-in-the-dark art preserving the heritage of Kyrgyzstan.</p>
+                <a href="#gallery" class="btn">Смотреть галерею / View Gallery</a>
             </div>
             <div>
-                <img src="alga-day.jpg" alt="Алга" class="hero-img">
+                <img src="alga-day.jpg" alt="Алга, Кыргызстан" class="hero-img">
             </div>
         </div>
     </section>
 
     <section id="gallery">
         <div class="container">
-            <p class="section-label">Этно-картины</p>
+            <p class="section-label">Этно-картины / Collection</p>
             <h2 class="section-title">Авторская <b>коллекция</b></h2>
             <div class="divider"></div>
 
             <div class="gallery-grid">
                 
-                <!-- Карточка 1: Алга • Шелковый путь -->
+                <!-- Карточка 1: Алга, Кыргызстан -->
                 <div class="art-card">
                     <div class="art-img-box">
-                        <img src="alga-day.jpg" alt="Алга" class="art-main-img">
+                        <img src="alga-day.jpg" alt="Алга, Кыргызстан" class="art-main-img">
                         <div class="art-badge">Главный шедевр</div>
                     </div>
                     <div class="art-thumbs">
@@ -121,15 +129,37 @@
                         <img src="alga-night.jpg" alt="Ночь" class="thumb-item" onclick="switchImage(this, 'alga-night.jpg')">
                         <img src="alga-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'alga-relief.jpg')">
                     </div>
-                    <h3 class="art-title">«Алга» • Шелковый путь</h3>
+                    <h3 class="art-title">«Алга, Кыргызстан»</h3>
+                    <div class="art-title-en">Alga, Kyrgyzstan (Horse)</div>
                     <p class="art-meta">Авторская техника • Свечение в темноте</p>
-                    <p class="art-desc">Глубокий смысловой код, соединяющий традиции предков и современное искусство.</p>
+                    <p class="art-desc">Мощный образ коня, символизирующий свободу, движение вперед и силу традиций Кыргызстана.</p>
                     <div class="art-footer">
-                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Купить</a>
+                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Inquiry</a>
                     </div>
                 </div>
 
-                <!-- Карточка 2: Слива -->
+                <!-- Карточка 2: Благодарность -->
+                <div class="art-card">
+                    <div class="art-img-box">
+                        <img src="blagodarnost-day.jpg" alt="Благодарность" class="art-main-img">
+                        <div class="art-badge">Рельеф</div>
+                    </div>
+                    <div class="art-thumbs">
+                        <img src="blagodarnost-day.jpg" alt="День" class="thumb-item active" onclick="switchImage(this, 'blagodarnost-day.jpg')">
+                        <img src="blagodarnost-interior.jpg" alt="Интерьер" class="thumb-item" onclick="switchImage(this, 'blagodarnost-interior.jpg')">
+                        <img src="blagodarnost-night.jpg" alt="Ночь" class="thumb-item" onclick="switchImage(this, 'blagodarnost-night.jpg')">
+                        <img src="blagodarnost-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'blagodarnost-relief.jpg')">
+                    </div>
+                    <h3 class="art-title">«Благодарность»</h3>
+                    <div class="art-title-en">Gratitude</div>
+                    <p class="art-meta">Холст • Текстурная паста, акрил</p>
+                    <p class="art-desc">Глубокая работа, наполненная теплом и гармонией. Ночью обретает магическое свечение.</p>
+                    <div class="art-footer">
+                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Inquiry</a>
+                    </div>
+                </div>
+
+                <!-- Карточка 3: Слива -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="sliva-day.jpg" alt="Слива" class="art-main-img">
@@ -142,14 +172,15 @@
                         <img src="sliva-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'sliva-relief.jpg')">
                     </div>
                     <h3 class="art-title">«Слива» («Этнофрукты»)</h3>
+                    <div class="art-title-en">Plum (Ethno-fruits)</div>
                     <p class="art-meta">Холст 35×75 см • Акрил, текстурная паста</p>
                     <p class="art-desc">Символ стойкости, обновления и здоровья. Живой символ красоты и плодородия.</p>
                     <div class="art-footer">
-                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Купить</a>
+                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Inquiry</a>
                     </div>
                 </div>
 
-                <!-- Карточка 3: Алмалар -->
+                <!-- Карточка 4: Алмалар -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="alma-day.jpg" alt="Алмалар" class="art-main-img">
@@ -162,14 +193,15 @@
                         <img src="alma-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'alma-relief.jpg')">
                     </div>
                     <h3 class="art-title">«Алмалар» («Этножемиштер»)</h3>
+                    <div class="art-title-en">Apples (Ethno-fruits)</div>
                     <p class="art-meta">Холст 35×75 см • Акрил, текстурная паста</p>
                     <p class="art-desc">Изобилие и богатство природы Кыргызстана, тепло родного сада.</p>
                     <div class="art-footer">
-                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Купить</a>
+                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Inquiry</a>
                     </div>
                 </div>
 
-                <!-- Карточка 4: Гранаттар -->
+                <!-- Карточка 5: Гранаттар -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="granat-day.jpg" alt="Гранаттар" class="art-main-img">
@@ -182,14 +214,15 @@
                         <img src="granat-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'granat-relief.jpg')">
                     </div>
                     <h3 class="art-title">«Гранаттар» («Этнофрукты»)</h3>
+                    <div class="art-title-en">Pomegranates (Ethno-fruits)</div>
                     <p class="art-meta">Холст 35×75 см • Акрил, текстурная паста</p>
                     <p class="art-desc">Символ изобилия и жизненной силы. В темноте светится красивым голубым светом.</p>
                     <div class="art-footer">
-                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Купить</a>
+                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Inquiry</a>
                     </div>
                 </div>
 
-                <!-- Карточка 5: Сияние Эдельвейса -->
+                <!-- Карточка 6: Сияние Эдельвейса -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="edelweiss-day.jpg" alt="Сияние Эдельвейса" class="art-main-img">
@@ -202,33 +235,43 @@
                         <img src="edelweiss-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'edelweiss-relief.jpg')">
                     </div>
                     <h3 class="art-title">«Сияние Эдельвейса»</h3>
+                    <div class="art-title-en">Edelweiss Glow</div>
                     <p class="art-meta">Холст 40×50 см • Рельефная техника</p>
                     <p class="art-desc">Символ чистоты и стойкости. Согревает душу своим мягким сиянием в темноте.</p>
                     <div class="art-footer">
-                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Купить</a>
+                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Inquiry</a>
                     </div>
                 </div>
 
-                <!-- Карточка 6: Этнозакат / Душа кочевника -->
+                <!-- Карточка 7: Этнозакат -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="zakat-day.jpg" alt="Этнозакат" class="art-main-img">
-                        <div class="art-badge">Триптих</div>
+                        <div class="art-badge">Пейзаж</div>
                     </div>
                     <div class="art-thumbs">
                         <img src="zakat-day.jpg" alt="День" class="thumb-item active" onclick="switchImage(this, 'zakat-day.jpg')">
                         <img src="zakat-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'zakat-relief.jpg')">
                         <img src="zakat-night.jpg" alt="Ночь" class="thumb-item" onclick="switchImage(this, 'zakat-night.jpg')">
                     </div>
-                    <h3 class="art-title">«Этнозакат» / Душа кочевника</h3>
+                    <h3 class="art-title">«Этнозакат»</h3>
+                    <div class="art-title-en">Ethno Sunset</div>
                     <p class="art-meta">Холст 60×80 см • Акрил, текстурная паста</p>
-                    <p class="art-desc">Образ гор и птиц в лучах заката. Ночью картина оживает магическим свечением.</p>
+                    <p class="art-desc">Образ гор и природы в лучах заката. Ночью картина оживает магическим свечением.</p>
                     <div class="art-footer">
-                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Купить</a>
+                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Inquiry</a>
                     </div>
                 </div>
 
             </div>
+        </div>
+    </section>
+
+    <section id="contacts">
+        <div class="container">
+            <h3>Связаться с автором / Contact</h3>
+            <p>По вопросам приобретения картин, заказа портретов и сотрудничества.</p>
+            <a href="https://t.me/mazitovaart" class="btn" target="_blank">Написать в Telegram</a>
         </div>
     </section>
 
@@ -247,7 +290,7 @@
     <footer>
         <div class="container">
             <p class="footer-logo">MazitovaArt</p>
-            <p class="footer-copy">© 2026 Вероника Мазитова. Все права защищены.</p>
+            <p class="footer-copy">© 2026 Вероника Мазитова (MazitovaArt). Все права защищены. / All rights reserved.</p>
         </div>
     </footer>
 </body>
