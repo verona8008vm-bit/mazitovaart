@@ -1,238 +1,106 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MazitovaArt — Художественная студия Вероники Мазитовой</title>
-<meta name="description" content="Художественная студия Вероники Мазитовой. Авторские рельефные картины в этно-стиле, светящиеся интерьерные полотна и портреты на заказ в Кыргызстане.">
-<meta name="keywords" content="Вероника Мазитова, MazitovaArt, художественная студия, картины на заказ Бишкек, Кант, этно-живопись, купить картину, светящиеся картины">
-<link rel="canonical" href="https://mazitovaartstudio.com/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MazitovaArt - Авторская галерея Вероники Мазитовой</title>
+    <meta name="description" content="Художественная студия Вероники Мазитовой. Авторские рельефные картины в этно-стиле, светящиеся в темноте, и мастер-классы.">
+    <link rel="canonical" href="https://mazitovaartstudio.com/">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --bg: #FAF6F0;
+            --primary: #2C3E35;
+            --gold: #C5A059;
+            --text: #2D3130;
+            --muted: #6B7271;
+            --border: #E3DCD2;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Шапка */
+        nav { background: #ffffff; border-bottom: 1px solid var(--border); padding: 15px 0; position: sticky; top: 0; z-index: 100; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--primary); }
+        .nav-links { display: flex; gap: 20px; list-style: none; font-size: 0.9rem; font-weight: 500; }
+        .nav-links a:hover { color: var(--gold); }
 
-<meta property="og:title" content="MazitovaArt — Художественная студия Вероники Мазитовой">
-<meta property="og:description" content="Авторские рельефные картины в этно-стиле, светящиеся интерьерные полотна и портреты на заказ.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://mazitovaartstudio.com/">
-<meta property="og:image" content="https://mazitovaartstudio.com/alga-day.jpg">
+        /* Главный экран */
+        #hero { padding: 80px 0; background: var(--bg); }
+        .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .hero-title { font-family: 'Cormorant Garamond', serif; font-size: 3rem; color: var(--primary); line-height: 1.2; margin-bottom: 20px; }
+        .hero-sub { color: var(--muted); margin-bottom: 30px; font-size: 1.1rem; }
+        .btn { display: inline-block; background: var(--primary); color: #fff; padding: 12px 30px; border-radius: 4px; font-weight: 500; transition: 0.3s; }
+        .btn:hover { background: var(--gold); }
+        .hero-img { width: 100%; border-radius: 8px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); }
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        /* Галерея */
+        #gallery { padding: 80px 0; background: rgba(243, 236, 227, 0.6); }
+        .section-label { text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.15em; color: var(--gold); margin-bottom: 10px; font-weight: 600; }
+        .section-title { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; color: var(--primary); margin-bottom: 20px; }
+        .divider { width: 60px; height: 3px; background: var(--gold); margin-bottom: 50px; }
+        
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }
+        .art-card { background: #ffffff; border: 1px solid var(--border); border-radius: 8px; padding: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+        .art-img-box { position: relative; overflow: hidden; border-radius: 6px; margin-bottom: 15px; background: #eee; height: 380px; }
+        .art-main-img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity 0.3s; }
+        .art-badge { position: absolute; top: 15px; right: 15px; background: var(--primary); color: #fff; font-size: 0.75rem; padding: 4px 10px; border-radius: 4px; }
+        
+        .art-thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 15px; }
+        .thumb-item { width: 100%; height: 60px; object-fit: cover; border: 2px solid transparent; border-radius: 4px; cursor: pointer; transition: 0.2s; }
+        .thumb-item:hover, .thumb-item.active { border-color: var(--gold); transform: scale(1.02); }
+        
+        .art-title { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--primary); margin-bottom: 8px; }
+        .art-meta { font-size: 0.85rem; color: var(--gold); font-weight: 600; margin-bottom: 8px; }
+        .art-desc { font-size: 0.9rem; color: var(--muted); margin-bottom: 20px; line-height: 1.5; }
+        .art-footer { display: flex; justify-content: flex-end; border-top: 1px solid var(--border); padding-top: 15px; }
+        .btn-sm { padding: 8px 20px; font-size: 0.85rem; }
 
-  :root {
-    --bg:       #FAF6F0;
-    --bg2:      #F3ECE3;
-    --primary:  #4A354F;
-    --gold:     #B88738;
-    --text:     #2D252E;
-    --muted:    #6E6270;
-    --border:   rgba(184, 135, 56, 0.25);
-  }
+        /* Подвал */
+        footer { background: var(--primary); color: #fff; padding: 40px 0; text-align: center; }
+        .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; margin-bottom: 10px; color: var(--gold); }
+        .footer-copy { font-size: 0.85rem; color: rgba(255,255,255,0.7); }
 
-  html { scroll-behavior: smooth; }
-
-  body {
-    background-color: var(--bg);
-    background-image: 
-      radial-gradient(circle at 10% 20%, rgba(218, 172, 224, 0.12) 0%, transparent 40%),
-      radial-gradient(circle at 90% 40%, rgba(163, 210, 230, 0.1) 0%, transparent 35%),
-      radial-gradient(circle at 40% 80%, rgba(240, 220, 160, 0.12) 0%, transparent 30%),
-      radial-gradient(circle at 80% 85%, rgba(220, 160, 160, 0.1) 0%, transparent 40%);
-    color: var(--text);
-    font-family: 'Inter', sans-serif;
-    font-weight: 300;
-    line-height: 1.6;
-    overflow-x: hidden;
-  }
-
-  nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 0.8rem 4rem;
-    background: rgba(250, 246, 240, 0.92);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border);
-  }
-  .nav-brand { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; }
-  .nav-logo-img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 1px solid var(--gold); }
-  .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 500; letter-spacing: 0.05em; color: var(--primary); }
-  .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
-  .nav-links a { color: var(--muted); font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; font-weight: 500; transition: color 0.3s; }
-  .nav-links a:hover { color: var(--gold); }
-
-  #hero { min-height: 100vh; display: flex; align-items: center; position: relative; padding: 7rem 4rem 3rem 4rem; }
-  .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center; width: 100%; max-width: 1200px; margin: 0 auto; }
-  .hero-eyebrow { font-size: 0.85rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; font-weight: 600; }
-  .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 4.8vw, 4.2rem); font-weight: 400; line-height: 1.15; color: var(--primary); margin-bottom: 1.5rem; }
-  .hero-title em { font-style: italic; color: var(--gold); }
-  .hero-sub { font-size: 1.05rem; color: var(--muted); max-width: 540px; margin-bottom: 2.5rem; }
-  .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
-  
-  .hero-image-wrapper { position: relative; border: 1px solid var(--border); padding: 12px; background: #ffffff; box-shadow: 0 15px 35px rgba(110,98,112,0.15); }
-  .hero-img { width: 100%; height: auto; display: block; }
-  .hero-tag { position: absolute; bottom: -12px; right: 20px; background: var(--primary); color: #ffffff; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.4rem 1.2rem; font-weight: 500; }
-
-  .btn { display: inline-block; padding: 1rem 2.2rem; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; text-decoration: none; transition: all 0.3s; cursor: pointer; border: none; font-family: 'Inter', sans-serif; text-align: center; }
-  .btn-primary { background: var(--primary); color: #ffffff; clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%); }
-  .btn-primary:hover { background: var(--gold); transform: translateY(-2px); }
-  .btn-outline { border: 1px solid var(--primary); color: var(--primary); background: transparent; }
-  .btn-outline:hover { border-color: var(--gold); color: var(--gold); background: rgba(184,135,56,0.05); }
-
-  section { padding: 6rem 2rem; }
-  .container { max-width: 1100px; margin: 0 auto; }
-  .section-label { font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; font-weight: 600; }
-  .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem, 3.8vw, 3rem); font-weight: 400; line-height: 1.2; color: var(--primary); }
-  .section-title em { font-style: italic; color: var(--gold); }
-  .divider { width: 70px; height: 1px; background: linear-gradient(to right, var(--gold), transparent); margin: 1.5rem 0; }
-
-  #manifest { background: rgba(243, 236, 227, 0.4); }
-  .manifest-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
-  .manifest-card { background: #ffffff; padding: 2.5rem; border: 1px solid var(--border); box-shadow: 0 10px 25px rgba(110,98,112,0.04); }
-  .manifest-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--primary); margin-bottom: 1rem; }
-  .manifest-card p { font-size: 0.95rem; color: var(--muted); line-height: 1.7; }
-
-  #about { background: rgba(243, 236, 227, 0.7); }
-  .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center; }
-  .about-text p { color: var(--text); line-height: 1.8; margin-bottom: 1.2rem; font-size: 1rem; }
-  .about-visual { display: flex; flex-direction: column; gap: 1.5rem; }
-  .about-img-box { border: 1px solid var(--border); padding: 8px; background: #ffffff; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
-  .about-img { width: 100%; height: auto; display: block; }
-  .quote-box { background: #ffffff; border-left: 3px solid var(--gold); padding: 1.5rem; margin-top: 1.5rem; font-style: italic; color: var(--primary); font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; line-height: 1.6; }
-
-  #services .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin-top: 3rem; }
-  .service-card { background: #ffffff; padding: 2.5rem 2rem; border: 1px solid var(--border); box-shadow: 0 8px 20px rgba(110,98,112,0.04); transition: all 0.3s; }
-  .service-card:hover { border-color: var(--primary); transform: translateY(-4px); }
-  .service-icon { font-size: 2.2rem; margin-bottom: 1rem; display: block; }
-  .service-name { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; margin-bottom: 0.8rem; color: var(--primary); font-weight: 500; }
-  .service-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
-  .service-price { margin-top: 1.5rem; font-size: 0.85rem; letter-spacing: 0.05em; color: var(--gold); font-weight: 600; }
-
-  #projects { background: rgba(243, 236, 227, 0.4); }
-  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
-  .project-card { background: #ffffff; border: 1px solid var(--border); padding: 2rem; box-shadow: 0 8px 20px rgba(0,0,0,0.03); display: flex; flex-direction: column; justify-content: space-between; }
-  .project-tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); font-weight: 600; margin-bottom: 0.5rem; }
-  .project-title { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: var(--primary); margin-bottom: 1rem; font-weight: 500; }
-  .project-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.7; margin-bottom: 1.5rem; }
-  .project-status { display: inline-block; padding: 0.3rem 0.8rem; background: var(--bg2); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); font-weight: 600; align-self: flex-start; }
-
-  #gallery { background: rgba(243, 236, 227, 0.6); }
-  .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; margin-top: 3rem; }
-  .art-card { background: #ffffff; border: 1px solid var(--border); padding: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between; }
-  
-  .art-img-box { position: relative; overflow: hidden; margin-bottom: 0.8rem; border: 1px solid var(--border); }
-  .art-img { width: 100%; height: 320px; object-fit: cover; display: block; transition: opacity 0.3s ease; }
-  .art-badge { position: absolute; top: 10px; right: 10px; background: var(--primary); color: #ffffff; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.3rem 0.8rem; font-weight: 500; z-index: 10; }
-  
-  .art-thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 1rem; }
-  .thumb-item { border: 2px solid var(--border); cursor: pointer; overflow: hidden; height: 60px; transition: all 0.2s; position: relative; }
-  .thumb-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .thumb-item:hover, .thumb-item.active { border-color: var(--primary); transform: scale(1.02); }
-  .thumb-label { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(74,53,79,0.85); color: #fff; font-size: 0.55rem; text-align: center; padding: 1px 0; font-weight: 500; }
-
-  .art-title { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--primary); margin-bottom: 0.4rem; font-weight: 600; }
-  .art-meta { font-size: 0.8rem; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.8rem; }
-  .art-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.6; margin-bottom: 1.2rem; }
-  .art-footer { display: flex; justify-content: flex-end; align-items: center; border-top: 1px solid var(--border); padding-top: 1rem; margin-top: auto; }
-  .btn-sm { padding: 0.6rem 1.2rem; font-size: 0.75rem; width: 100%; }
-
-  .order-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 4rem; align-items: start; margin-top: 3rem; }
-  .order-info p { color: var(--text); font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem; }
-  .contact-list { list-style: none; display: flex; flex-direction: column; gap: 1.2rem; }
-  .contact-list li { display: flex; align-items: center; gap: 1rem; font-size: 0.95rem; color: var(--text); }
-  .contact-list a { color: var(--primary); text-decoration: none; transition: color 0.3s; font-weight: 600; }
-  .contact-list a:hover { color: var(--gold); }
-  .contact-icon { width: 42px; height: 42px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--primary); background: #ffffff; border-radius: 50%; }
-  .order-form { display: flex; flex-direction: column; gap: 1.2rem; background: #ffffff; padding: 2.5rem; border: 1px solid var(--border); box-shadow: 0 15px 35px rgba(110,98,112,0.06); }
-  .field { display: flex; flex-direction: column; gap: 0.4rem; }
-  .field label { font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-  .field input, .field select, .field textarea { background: var(--bg); border: 1px solid var(--border); color: var(--text); padding: 0.9rem 1rem; font-family: 'Inter', sans-serif; font-size: 0.95rem; outline: none; transition: border-color 0.3s; }
-  .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--primary); background: #ffffff; }
-  .field textarea { min-height: 110px; }
-
-  footer { background: var(--primary); color: #ffffff; padding: 3rem 2rem; text-align: center; }
-  .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--bg); margin-bottom: 1.5rem; }
-  .footer-links { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem; }
-  .footer-links a { color: rgba(250,246,240,0.7); font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; transition: color 0.3s; }
-  .footer-links a:hover { color: #ffffff; }
-  .footer-copy { font-size: 0.8rem; color: rgba(250,246,240,0.4); }
-
-  @media (max-width: 900px) {
-    nav { padding: 1rem 2rem; }
-    .nav-links { display: none; }
-    #hero { padding: 7rem 1.5rem 3rem 1.5rem; }
-    .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
-    .hero-cta { justify-content: center; }
-    .about-grid, .order-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-  }
-</style>
+        @media (max-width: 768px) {
+            .hero-grid { grid-template-columns: 1fr; }
+            .hero-title { font-size: 2.2rem; }
+        }
+    </style>
 </head>
 <body>
 
-<nav>
-  <a class="nav-brand" href="#hero">
-    <img src="logo.png" alt="MazitovaArt" class="nav-logo-img" onerror="this.onerror=null; this.src='logo.png.jpg';">
-    <span class="nav-logo">MazitovaArt</span>
-  </a>
-  <ul class="nav-links">
-    <li><a href="#manifest">Уникальность</a></li>
-    <li><a href="#about">Об авторе</a></li>
-    <li><a href="#services">Услуги</a></li>
-    <li><a href="#gallery">Галерея</a></li>
-    <li><a href="#order">Контакты</a></li>
-  </ul>
-</nav>
+    <nav>
+        <div class="container nav-container">
+            <a href="#" class="nav-brand">MazitovaArt</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Главная</a></li>
+                <li><a href="#gallery">Картины</a></li>
+            </ul>
+        </div>
+    </nav>
 
-<section id="hero">
-  <div class="hero-grid">
-    <div class="hero-text">
-      <p class="hero-eyebrow">Художественная студия · Этно-живопись</p>
-      <h1 class="hero-title">Картины в <em>этно-стиле</em>, которые оживают ночью</h1>
-      <p class="hero-sub">Авторские рельефные картины и портреты с душой. Глубокий смысловой код, хранящий ценности и наследие Кыргызстана.</p>
-      <div class="hero-cta">
-        <a href="#gallery" class="btn btn-primary">Смотреть галерею</a>
-        <a href="#order" class="btn btn-outline">Заказать работу</a>
-      </div>
-    </div>
-    <div class="hero-image-wrapper">
-      <img src="alga-day.jpg" alt="Алга, Кыргызстан!" class="hero-img" onerror="this.onerror=null; this.src='alga-day.jpg.jpg';">
-      <div class="hero-tag">Главный шедевр</div>
-    </div>
-  </div>
-</section>
+    <section id="hero">
+        <div class="container hero-grid">
+            <div>
+                <p class="section-label">Авторская живопись • Кант / Бишкек</p>
+                <h1 class="hero-title">Картины в этно-стиле, которые оживают ночью</h1>
+                <p class="hero-sub">Авторские рельефные картины и портреты с душой. Глубокий смысловой код, хранящий ценности и наследие Кыргызстана.</p>
+                <a href="#gallery" class="btn">Смотреть галерею</a>
+            </div>
+            <div>
+                <img src="alga-day.jpg" alt="Алга" class="hero-img">
+            </div>
+        </div>
+    </section>
 
-<section id="manifest">
-  <div class="container">
-    <div>
-      <p class="section-label">Философия бренда</p>
-      <h2 class="section-title">В чём <em>уникальность</em> работ MazitovaArt?</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="manifest-grid">
-      <div class="manifest-card">
-        <h3>✨ Второе дыхание ночью</h3>
-        <p>Каждая картина имеет секрет. Днём это глубокая живопись, а ночью — магическое свечение, создающее неповторимую атмосферу в интерьере.</p>
-      </div>
-      <div class="manifest-card">
-        <h3>🎨 Обвивающий рельеф и объем</h3>
-        <p>Авторская техника нанесения акриловых красок и текстурной пасты делает полотна осязаемыми, живыми и трёхмерными.</p>
-      </div>
-      <div class="manifest-card">
-        <h3>🏛 Глубокий смысловой код</h3>
-        <p>Этно-мотивы, символы и истории хранят ценности и наследие Кыргызстана. Каждая работа создаётся в единственном экземпляре.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-text">
-        <p class="section-label">Об авторе</p>
-        <h2 class="section-title">Вероника <em>Мазитова</em></h2>
-        <div class="divider"></div>
-</section>
-
-    <!-- СЕКЦИЯ ГАЛЕРЕИ КАРТИН -->
     <section id="gallery">
         <div class="container">
             <p class="section-label">Этно-картины</p>
@@ -241,7 +109,27 @@
 
             <div class="gallery-grid">
                 
-                <!-- Карточка 1: Слива -->
+                <!-- Карточка 1: Алга • Шелковый путь -->
+                <div class="art-card">
+                    <div class="art-img-box">
+                        <img src="alga-day.jpg" alt="Алга" class="art-main-img">
+                        <div class="art-badge">Главный шедевр</div>
+                    </div>
+                    <div class="art-thumbs">
+                        <img src="alga-day.jpg" alt="День" class="thumb-item active" onclick="switchImage(this, 'alga-day.jpg')">
+                        <img src="alga-interior.jpg" alt="Интерьер" class="thumb-item" onclick="switchImage(this, 'alga-interior.jpg')">
+                        <img src="alga-night.jpg" alt="Ночь" class="thumb-item" onclick="switchImage(this, 'alga-night.jpg')">
+                        <img src="alga-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'alga-relief.jpg')">
+                    </div>
+                    <h3 class="art-title">«Алга» • Шелковый путь</h3>
+                    <p class="art-meta">Авторская техника • Свечение в темноте</p>
+                    <p class="art-desc">Глубокий смысловой код, соединяющий традиции предков и современное искусство.</p>
+                    <div class="art-footer">
+                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Купить</a>
+                    </div>
+                </div>
+
+                <!-- Карточка 2: Слива -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="sliva-day.jpg" alt="Слива" class="art-main-img">
@@ -261,7 +149,7 @@
                     </div>
                 </div>
 
-                <!-- Карточка 2: Алмалар -->
+                <!-- Карточка 3: Алмалар -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="alma-day.jpg" alt="Алмалар" class="art-main-img">
@@ -281,7 +169,7 @@
                     </div>
                 </div>
 
-                <!-- Карточка 3: Гранаттар -->
+                <!-- Карточка 4: Гранаттар -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="granat-day.jpg" alt="Гранаттар" class="art-main-img">
@@ -301,7 +189,7 @@
                     </div>
                 </div>
 
-                <!-- Карточка 4: Сияние Эдельвейса -->
+                <!-- Карточка 5: Сияние Эдельвейса -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="edelweiss-day.jpg" alt="Сияние Эдельвейса" class="art-main-img">
@@ -321,7 +209,7 @@
                     </div>
                 </div>
 
-                <!-- Карточка 5: Этнозакат / Душа кочевника -->
+                <!-- Карточка 6: Этнозакат / Душа кочевника -->
                 <div class="art-card">
                     <div class="art-img-box">
                         <img src="zakat-day.jpg" alt="Этнозакат" class="art-main-img">
@@ -340,31 +228,10 @@
                     </div>
                 </div>
 
-                <!-- Карточка 6: Шелковый путь / Alga -->
-                <div class="art-card">
-                    <div class="art-img-box">
-                        <img src="alga-day.jpg" alt="Шелковый путь" class="art-main-img">
-                        <div class="art-badge">Премиум</div>
-                    </div>
-                    <div class="art-thumbs">
-                        <img src="alga-day.jpg" alt="День" class="thumb-item active" onclick="switchImage(this, 'alga-day.jpg')">
-                        <img src="alga-interior.jpg" alt="Интерьер" class="thumb-item" onclick="switchImage(this, 'alga-interior.jpg')">
-                        <img src="alga-night.jpg" alt="Ночь" class="thumb-item" onclick="switchImage(this, 'alga-night.jpg')">
-                        <img src="alga-relief.jpg" alt="Рельеф" class="thumb-item" onclick="switchImage(this, 'alga-relief.jpg')">
-                    </div>
-                    <h3 class="art-title">«Алга» • Шелковый путь</h3>
-                    <p class="art-meta">Авторская техника • Свечение в темноте</p>
-                    <p class="art-desc">Глубокий смысловой код, соединяющий традиции предков и современное искусство.</p>
-                    <div class="art-footer">
-                        <a href="https://t.me/mazitovaart" class="btn btn-sm" target="_blank">Заказать / Купить</a>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
-    <!-- СКРИПТ ПЕРЕКЛЮЧЕНИЯ КАРТИНОК ПО МИНИАТЮРАМ -->
     <script>
         function switchImage(thumbElement, imageSrc) {
             const card = thumbElement.closest('.art-card');
