@@ -5,41 +5,74 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Основные SEO-теги и заголовки -->
-    <title>MazitovaArt — Художественная студия Вероники Мазитовой</title>
-    <meta name="description" content="MazitovaArt — авторские рельефные картины в этно-стиле, светящиеся в темноте, портреты на заказ, детские книги и цифровые раскраски. Textured & Ethno Art, custom paintings worldwide.">
-    <meta name="keywords" content="MazitovaArt, Вероника Мазитова, картины на заказ, рельефная живопись, светящиеся картины, этно-стиль, детские книги, антистресс раскраски, textured art, glow in the dark painting, custom portrait, buy original art, Kyrgyzstan art">
-    <meta name="robots" content="index, follow">
+    <title>Veronika Mazitova | MazitovaArt — Светящиеся картины и этно-живопись</title>
+    <meta name="description" content="Veronika Mazitova | MazitovaArt — авторские рельефные картины в этно-стиле, светящиеся в темноте, портреты на заказ, детские книги и раскраски. Glow & textured ethno art with worldwide shipping.">
+    <meta name="keywords" content="Veronika Mazitova, MazitovaArt, Вероника Мазитова, картины на заказ, рельефная живопись, светящиеся картины в темноте, этно-стиль Кыргызстан, портрет на заказ Бишкек, мастер-классы Кант, glow in the dark painting, textured impasto art, Kyrgyz ethnic art, custom portrait, buy original art">
+    <meta name="author" content="Veronika Mazitova | MazitovaArt">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://mazitovaartstudio.com/">
+    <link rel="alternate" hreflang="ru" href="https://mazitovaartstudio.com/?lang=ru">
+    <link rel="alternate" hreflang="en" href="https://mazitovaartstudio.com/?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://mazitovaartstudio.com/">
     
     <!-- Open Graph для Instagram, Telegram, WhatsApp и соцсетей -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="MazitovaArt — Авторские картины, книги и арт-портал">
+    <meta property="og:site_name" content="Veronika Mazitova | MazitovaArt">
+    <meta property="og:title" content="Veronika Mazitova | MazitovaArt — Светящиеся картины, этно-арт и книги">
     <meta property="og:description" content="Рельефные картины в этно-стиле, которые оживают ночью. Портреты на заказ, авторские книги и раскраски. Доставка по всему миру.">
-    <meta property="og:url" content="https://verona8008vm-bit.github.io/mazitovaart/">
-    <meta property="og:image" content="https://verona8008vm-bit.github.io/mazitovaart/edelweiss-day.jpg">
+    <meta property="og:url" content="https://mazitovaartstudio.com/">
+    <meta property="og:image" content="https://verona8008vm-bit.github.io/mazitovaart/alga-day.jpg">
 
-    <!-- Микроразметка Schema.org для поисковых роботов (Художник и Автор) -->
+    <!-- Микроразметка Schema.org для поисковых роботов и рекомендаций -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Вероника Мазитова",
-      "alternateName": "MazitovaArt",
-      "jobTitle": "Художник, иллюстратор, автор книг",
-      "url": "https://verona8008vm-bit.github.io/mazitovaart/",
-      "image": "https://verona8008vm-bit.github.io/mazitovaart/logo.jpg",
-      "sameAs": [
-        "https://www.instagram.com/mazitovaart",
-        "https://www.instagram.com/mazitovaartkids"
-      ],
-      "knowsAbout": [
-        "Рельефная живопись",
-        "Этно-символизм",
-        "Картины на заказ",
-        "Детские книги",
-        "Раскраски",
-        "Textured Art",
-        "Custom Paintings"
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://mazitovaartstudio.com/#artist",
+          "name": "Veronika Mazitova",
+          "alternateName": ["Вероника Мазитова", "MazitovaArt", "Veronika Mazitova | MazitovaArt"],
+          "jobTitle": "Contemporary Artist, Portraitist, Art Educator & Author",
+          "url": "https://mazitovaartstudio.com/",
+          "image": "https://verona8008vm-bit.github.io/mazitovaart/artist.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kant",
+            "addressRegion": "Chuy Region",
+            "addressCountry": "KG"
+          },
+          "sameAs": [
+            "https://www.instagram.com/mazitovaart",
+            "https://www.instagram.com/mazitovaartkids",
+            "https://www.youtube.com/@VeronikaMazitova",
+            "https://www.saatchiart.com/en-gb/mazitovaart",
+            "https://verona8008vm-bit.github.io/mazitovaart/"
+          ],
+          "knowsAbout": [
+            "Рельефная живопись",
+            "Светящиеся картины с люминофором",
+            "Этно-символизм Кыргызстана",
+            "Портреты на заказ",
+            "Детские книги и раскраски",
+            "Textured Impasto Art",
+            "Glow in the Dark Paintings",
+            "Custom Paintings"
+          ]
+        },
+        {
+          "@type": "ArtGallery",
+          "@id": "https://mazitovaartstudio.com/#studio",
+          "name": "Veronika Mazitova | MazitovaArt",
+          "url": "https://mazitovaartstudio.com/",
+          "founder": { "@id": "https://mazitovaartstudio.com/#artist" },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kant",
+            "addressRegion": "Chuy Region",
+            "addressCountry": "KG"
+          }
+        }
       ]
     }
     </script>
@@ -68,18 +101,36 @@
       }
       nav {
         position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-        display: flex; justify-content: space-between; align-items: center;
+        display: flex; justify-content: space-between; align-items: center; gap: 1rem;
         padding: 0.8rem 4rem;
         background: rgba(250, 246, 240, 0.92);
         backdrop-filter: blur(12px);
         border-bottom: 1px solid var(--border);
       }
-      .nav-brand { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; }
+      .nav-brand { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; flex-shrink: 0; }
       .nav-logo-img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 1px solid var(--gold); }
-      .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 500; color: var(--primary); }
-      .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
-      .nav-links a { color: var(--muted); font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+      .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 500; color: var(--primary); }
+      .nav-links { display: flex; gap: 1.6rem; list-style: none; align-items: center; }
+      .nav-links a { color: var(--muted); font-size: 0.82rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; font-weight: 500; transition: color 0.3s; white-space: nowrap; }
       .nav-links a:hover { color: var(--gold); }
+
+      .nav-right { display: flex; align-items: center; gap: 0.75rem; flex-shrink: 0; }
+      .lang-switch { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; background: #ffffff; }
+      .lang-btn { border: none; background: transparent; padding: 0.35rem 0.75rem; font-size: 0.75rem; font-weight: 600; cursor: pointer; color: var(--muted); transition: all 0.2s; font-family: 'Inter', sans-serif; }
+      .lang-btn.active { background: var(--primary); color: #ffffff; }
+
+      .social-bar { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.25rem; }
+      .social-bar--center { justify-content: center; margin: 1.25rem auto 1.75rem auto; }
+      .social-pill {
+        display: inline-flex; align-items: center; gap: 0.45rem;
+        padding: 0.55rem 1.05rem; border-radius: 999px;
+        border: 1px solid rgba(250,246,240,0.35);
+        color: #FAF6F0; text-decoration: none; font-size: 0.82rem; font-weight: 500;
+        transition: all 0.25s ease;
+      }
+      .social-pill:hover { background: var(--gold); border-color: var(--gold); color: #ffffff; transform: translateY(-2px); }
+      .social-pill--light { color: var(--primary); border-color: var(--border); background: #ffffff; }
+      .social-pill--light:hover { background: var(--primary); border-color: var(--primary); color: #ffffff; }
 
       #hero { min-height: 100vh; display: flex; align-items: center; padding: 7rem 4rem 3rem 4rem; }
       .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center; width: 100%; max-width: 1200px; margin: 0 auto; }
@@ -150,14 +201,14 @@
       .portal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 3rem; }
       .portal-card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.04); border: 1px solid var(--border); }
       .portal-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; margin-bottom: 15px; color: var(--primary); }
-      .portal-card p { color: var(--muted); font-size: 0.95px; margin-bottom: 20px; line-height: 1.7; }
+      .portal-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; line-height: 1.7; }
 
       .order-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 4rem; align-items: start; margin-top: 3rem; }
       .order-info p { color: var(--text); font-size: 1rem; line-height: 1.8; margin-bottom: 1.5rem; }
       .contact-list { list-style: none; display: flex; flex-direction: column; gap: 1.2rem; }
       .contact-list li { display: flex; align-items: center; gap: 1rem; font-size: 0.95rem; color: var(--text); }
       .contact-list a { color: var(--primary); text-decoration: none; font-weight: 600; }
-      .contact-icon { width: 42px; height: 42px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--primary); background: #ffffff; border-radius: 50%; }
+      .contact-icon { width: 42px; height: 42px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--primary); background: #ffffff; border-radius: 50%; flex-shrink: 0; }
       .order-form { display: flex; flex-direction: column; gap: 1.2rem; background: #ffffff; padding: 2.5rem; border: 1px solid var(--border); box-shadow: 0 15px 35px rgba(110,98,112,0.06); }
       .field { display: flex; flex-direction: column; gap: 0.4rem; }
       .field label { font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
@@ -165,16 +216,18 @@
       .field textarea { min-height: 110px; }
 
       footer { background: var(--primary); color: #ffffff; padding: 3rem 2rem; text-align: center; margin-top: 4rem; }
-      .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--bg); margin-bottom: 1.5rem; }
-      .footer-links { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem; }
+      .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--bg); margin-bottom: 1rem; }
+      .footer-links { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
       .footer-links a { color: rgba(250,246,240,0.7); font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; }
-      .footer-copy { font-size: 0.8rem; color: rgba(250,246,240,0.4); }
+      .footer-copy { font-size: 0.8rem; color: rgba(250,246,240,0.55); }
 
       @media (max-width: 900px) {
-        nav { padding: 1rem 2rem; }
+        nav { padding: 0.8rem 1.25rem; }
         .nav-links { display: none; }
         #hero { padding: 7rem 1.5rem 3rem 1.5rem; }
         .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
+        .hero-cta, .social-bar { justify-content: center; }
+        .about-grid, .order-grid { grid-template-columns: 1fr; gap: 2.5rem; }
         .portal-grid { grid-template-columns: 1fr; }
       }
     </style>
@@ -183,7 +236,7 @@
 
 <nav>
   <a class="nav-brand" href="#hero">
-    <img src="logo.jpg" alt="MazitovaArt" class="nav-logo-img">
+    <img src="logo.jpg" alt="Veronika Mazitova | MazitovaArt логотип" class="nav-logo-img">
     <span class="nav-logo">MazitovaArt</span>
   </a>
   <ul class="nav-links">
@@ -194,12 +247,18 @@
     <li><a href="#portal">Арт-портал</a></li>
     <li><a href="#order">Контакты</a></li>
   </ul>
+  <div class="nav-right">
+    <div class="lang-switch" role="group" aria-label="Language switch">
+      <button type="button" class="lang-btn active" data-lang="ru" onclick="setLanguage('ru')">RU</button>
+      <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
+    </div>
+  </div>
 </nav>
 
 <section id="hero">
   <div class="hero-grid">
     <div class="hero-text">
-      <p class="hero-eyebrow">Художественная студия · Этно-живопись</p>
+      <p class="hero-eyebrow">Veronika Mazitova | MazitovaArt · Этно-живопись</p>
       <h1 class="hero-title">Картины в <em>этно-стиле</em>, которые оживают ночью</h1>
       <p class="hero-sub">Авторские рельефные картины и портреты с душой. Глубокий смысловой код, хранящий ценности и наследие Кыргызстана.</p>
       <div class="hero-cta">
@@ -208,7 +267,7 @@
       </div>
     </div>
     <div class="hero-image-wrapper">
-      <img src="alga-day.jpg" alt="Алга, Кыргызстан!" class="hero-img">
+      <img src="alga-day.jpg" alt="Алга, Кыргызстан! — рельефная картина Veronika Mazitova | MazitovaArt" class="hero-img">
       <div class="hero-tag">Главный шедевр</div>
     </div>
   </div>
@@ -245,14 +304,14 @@
         <p class="section-label">Об авторе</p>
         <h2 class="section-title">Вероника <em>Мазитова</em></h2>
         <div class="divider"></div>
-        <p>Я художник, основатель художественной студии с более чем 20-летним опытом. Моё творчество родилось на стыке культур: <strong>я родилась и выросла в Кыргызстане</strong>, впитывая с детства кыргызский колорит, традиции и историю.</p>
+        <p>Я художник, основатель художественной студии <strong>Veronika Mazitova | MazitovaArt</strong> с более чем 20-летним опытом. Моё творчество родилось на стыке культур: <strong>я родилась и выросла в Кыргызстане</strong>, впитывая с детства кыргызский колорит, традиции и историю.</p>
         <div class="quote-box">
           “Это полотно — не просто изображение, а визуализация первозданной силы, абсолютной свободы и непоколебимого духа.”
         </div>
       </div>
       <div class="about-visual">
         <div class="about-img-box">
-          <img src="artist.jpg" alt="Вероника Мазитова" class="about-img">
+          <img src="artist.jpg" alt="Вероника Мазитова — художник Veronika Mazitova | MazitovaArt" class="about-img">
         </div>
       </div>
     </div>
@@ -301,20 +360,20 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Главный шедевр</span>
-            <img id="art-img-0" src="alga-day.jpg" alt="Алга, Кыргызстан!" class="art-img">
+            <img id="art-img-0" src="alga-day.jpg" alt="Алга, Кыргызстан! — рельефная картина" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(0, 'alga-day.jpg', this)"><img src="alga-day.jpg"><span class="thumb-label">День</span></div>
-            <div class="thumb-item" onclick="switchView(0, 'alga-night.jpg', this)"><img src="alga-night.jpg"><span class="thumb-label">Ночь</span></div>
-            <div class="thumb-item" onclick="switchView(0, 'alga-relief.jpg', this)"><img src="alga-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(0, 'alga-interior.jpg', this)"><img src="alga-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(0, 'alga-day.jpg', this)"><img src="alga-day.jpg" alt="Алга день"><span class="thumb-label">День</span></div>
+            <div class="thumb-item" onclick="switchView(0, 'alga-night.jpg', this)"><img src="alga-night.jpg" alt="Алга ночь"><span class="thumb-label">Ночь</span></div>
+            <div class="thumb-item" onclick="switchView(0, 'alga-relief.jpg', this)"><img src="alga-relief.jpg" alt="Алга рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(0, 'alga-interior.jpg', this)"><img src="alga-interior.jpg" alt="Алга интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">«Алга, Кыргызстан!»</h3>
           <div class="art-meta">Этно-символизм · Авторская техника</div>
           <p class="art-desc">Самая важная и мощная работа студии. Огненный конь как символ неукротимой энергии, свободы и движения вперед.</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать / Обсудить</a>
+          <a href="#order" onclick="selectArt('«Алга, Кыргызстан!»')" class="btn btn-primary btn-sm">Заказать / Обсудить</a>
         </div>
       </div>
 
@@ -323,20 +382,20 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Этно-мифология</span>
-            <img id="art-img-1" src="blagodarnost-day.jpg" alt="Благодарность" class="art-img">
+            <img id="art-img-1" src="blagodarnost-day.jpg" alt="Благодарность — светящаяся картина" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(1, 'blagodarnost-day.jpg', this)"><img src="blagodarnost-day.jpg"><span class="thumb-label">День</span></div>
-            <div class="thumb-item" onclick="switchView(1, 'blagodarnost-night.jpg', this)"><img src="blagodarnost-night.jpg"><span class="thumb-label">Ночь</span></div>
-            <div class="thumb-item" onclick="switchView(1, 'blagodarnost-relief.jpg', this)"><img src="blagodarnost-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(1, 'blagodarnost-interior.jpg', this)"><img src="blagodarnost-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(1, 'blagodarnost-day.jpg', this)"><img src="blagodarnost-day.jpg" alt="Благодарность день"><span class="thumb-label">День</span></div>
+            <div class="thumb-item" onclick="switchView(1, 'blagodarnost-night.jpg', this)"><img src="blagodarnost-night.jpg" alt="Благодарность ночь"><span class="thumb-label">Ночь</span></div>
+            <div class="thumb-item" onclick="switchView(1, 'blagodarnost-relief.jpg', this)"><img src="blagodarnost-relief.jpg" alt="Благодарность рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(1, 'blagodarnost-interior.jpg', this)"><img src="blagodarnost-interior.jpg" alt="Благодарность интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">1. «Благодарность»</h3>
           <div class="art-meta">Холст 40×60 см · Частная коллекция</div>
           <p class="art-desc">Атмосферное полотно погружает зрителя в сакральный мир ночного пейзажа и этно-мифологии.</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать похожую</a>
+          <a href="#order" onclick="selectArt('«Благодарность»')" class="btn btn-primary btn-sm">Заказать похожую</a>
         </div>
       </div>
 
@@ -345,20 +404,20 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Светится зелёным</span>
-            <img id="art-img-2" src="edelweiss-day.jpg" alt="Сияние Эдельвейса" class="art-img">
+            <img id="art-img-2" src="edelweiss-day.jpg" alt="Сияние Эдельвейса — рельефная картина с люминофором" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(2, 'edelweiss-day.jpg', this)"><img src="edelweiss-day.jpg"><span class="thumb-label">День</span></div>
-            <div class="thumb-item" onclick="switchView(2, 'edelweiss-night.jpg', this)"><img src="edelweiss-night.jpg"><span class="thumb-label">Ночь</span></div>
-            <div class="thumb-item" onclick="switchView(2, 'edelweiss-relief.jpg', this)"><img src="edelweiss-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(2, 'edelweiss-interior.jpg', this)"><img src="edelweiss-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(2, 'edelweiss-day.jpg', this)"><img src="edelweiss-day.jpg" alt="Эдельвейс день"><span class="thumb-label">День</span></div>
+            <div class="thumb-item" onclick="switchView(2, 'edelweiss-night.jpg', this)"><img src="edelweiss-night.jpg" alt="Эдельвейс ночь"><span class="thumb-label">Ночь</span></div>
+            <div class="thumb-item" onclick="switchView(2, 'edelweiss-relief.jpg', this)"><img src="edelweiss-relief.jpg" alt="Эдельвейс рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(2, 'edelweiss-interior.jpg', this)"><img src="edelweiss-interior.jpg" alt="Эдельвейс интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">2. «Сияние Эдельвейса»</h3>
           <div class="art-meta">Холст 40×50 см · Рельефная техника</div>
           <p class="art-desc">Эдельвейс — символ чистоты и стойкости, который всегда будет согревать вашу душу своим сиянием.</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать / Купить</a>
+          <a href="#order" onclick="selectArt('«Сияние Эдельвейса»')" class="btn btn-primary btn-sm">Заказать / Купить</a>
         </div>
       </div>
 
@@ -367,18 +426,18 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Триптих</span>
-            <img id="art-img-3" src="dance-relief.jpg" alt="Танец природы" class="art-img">
+            <img id="art-img-3" src="dance-relief.jpg" alt="Танец природы — триптих" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(3, 'dance-relief.jpg', this)"><img src="dance-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(3, 'dance-interior.jpg', this)"><img src="dance-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(3, 'dance-relief.jpg', this)"><img src="dance-relief.jpg" alt="Танец природы рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(3, 'dance-interior.jpg', this)"><img src="dance-interior.jpg" alt="Танец природы интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">3. «Танец природы» (Триптих)</h3>
           <div class="art-meta">Холст 90×60 см · Этно-экспрессионизм</div>
           <p class="art-desc">Три танцующие женщины в традиционных костюмах на фоне пейзажей Центральной Азии.</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать триптих</a>
+          <a href="#order" onclick="selectArt('«Танец природы» (Триптих)')" class="btn btn-primary btn-sm">Заказать триптих</a>
         </div>
       </div>
 
@@ -387,20 +446,20 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Этнофрукты</span>
-            <img id="art-img-4" src="granat-day.jpg" alt="Гранаттар" class="art-img">
+            <img id="art-img-4" src="granat-day.jpg" alt="Гранаттар — Этнофрукты" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(4, 'granat-day.jpg', this)"><img src="granat-day.jpg"><span class="thumb-label">День</span></div>
-            <div class="thumb-item" onclick="switchView(4, 'granat-night.jpg', this)"><img src="granat-night.jpg"><span class="thumb-label">Ночь</span></div>
-            <div class="thumb-item" onclick="switchView(4, 'granat-relief.jpg', this)"><img src="granat-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(4, 'granat-interior.jpg', this)"><img src="granat-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(4, 'granat-day.jpg', this)"><img src="granat-day.jpg" alt="Гранат день"><span class="thumb-label">День</span></div>
+            <div class="thumb-item" onclick="switchView(4, 'granat-night.jpg', this)"><img src="granat-night.jpg" alt="Гранат ночь"><span class="thumb-label">Ночь</span></div>
+            <div class="thumb-item" onclick="switchView(4, 'granat-relief.jpg', this)"><img src="granat-relief.jpg" alt="Гранат рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(4, 'granat-interior.jpg', this)"><img src="granat-interior.jpg" alt="Гранат интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">«Гранаттар» («Этнофрукты»)</h3>
           <div class="art-meta">Холст 35×75 см · Синий свет</div>
           <p class="art-desc">Символ изобилия, плодородия и жизненной силы. В темноте светится красивым голубым цветом.</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать / Купить</a>
+          <a href="#order" onclick="selectArt('«Гранаттар» («Этнофрукты»)')" class="btn btn-primary btn-sm">Заказать / Купить</a>
         </div>
       </div>
 
@@ -409,20 +468,20 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Этнофрукты</span>
-            <img id="art-img-5" src="sliva-day.jpg" alt="Слива" class="art-img">
+            <img id="art-img-5" src="sliva-day.jpg" alt="Слива — Этнофрукты" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(5, 'sliva-day.jpg', this)"><img src="sliva-day.jpg"><span class="thumb-label">День</span></div>
-            <div class="thumb-item" onclick="switchView(5, 'sliva-night.jpg', this)"><img src="sliva-night.jpg"><span class="thumb-label">Ночь</span></div>
-            <div class="thumb-item" onclick="switchView(5, 'sliva-relief.jpg', this)"><img src="sliva-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(5, 'sliva-interior.jpg', this)"><img src="sliva-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(5, 'sliva-day.jpg', this)"><img src="sliva-day.jpg" alt="Слива день"><span class="thumb-label">День</span></div>
+            <div class="thumb-item" onclick="switchView(5, 'sliva-night.jpg', this)"><img src="sliva-night.jpg" alt="Слива ночь"><span class="thumb-label">Ночь</span></div>
+            <div class="thumb-item" onclick="switchView(5, 'sliva-relief.jpg', this)"><img src="sliva-relief.jpg" alt="Слива рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(5, 'sliva-interior.jpg', this)"><img src="sliva-interior.jpg" alt="Слива интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">«Слива» («Этнофрукты»)</h3>
           <div class="art-meta">Холст 35×75 см · Синий свет</div>
           <p class="art-desc">Символ стойкости, обновления и здоровья. Простая радость из собственного сада.</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать / Купить</a>
+          <a href="#order" onclick="selectArt('«Слива» («Этнофрукты»)')" class="btn btn-primary btn-sm">Заказать / Купить</a>
         </div>
       </div>
 
@@ -431,20 +490,20 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Этножемиштер</span>
-            <img id="art-img-6" src="alma-day.jpg" alt="Алмалар" class="art-img">
+            <img id="art-img-6" src="alma-day.jpg" alt="Алмалар — Этножемиштер" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(6, 'alma-day.jpg', this)"><img src="alma-day.jpg"><span class="thumb-label">День</span></div>
-            <div class="thumb-item" onclick="switchView(6, 'alma-night.jpg', this)"><img src="alma-night.jpg"><span class="thumb-label">Ночь</span></div>
-            <div class="thumb-item" onclick="switchView(6, 'alma-relief.jpg', this)"><img src="alma-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(6, 'alma-interior.jpg', this)"><img src="alma-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(6, 'alma-day.jpg', this)"><img src="alma-day.jpg" alt="Алма день"><span class="thumb-label">День</span></div>
+            <div class="thumb-item" onclick="switchView(6, 'alma-night.jpg', this)"><img src="alma-night.jpg" alt="Алма ночь"><span class="thumb-label">Ночь</span></div>
+            <div class="thumb-item" onclick="switchView(6, 'alma-relief.jpg', this)"><img src="alma-relief.jpg" alt="Алма рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(6, 'alma-interior.jpg', this)"><img src="alma-interior.jpg" alt="Алма интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">«Алмалар» («Этножемиштер»)</h3>
           <div class="art-meta">Холст 35×75 см · Синий свет</div>
           <p class="art-desc">Өз багыбызда өскөн Кыргызстандын берешен жемиштери. Молчулуктун, берекенин символу!</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать / Купить</a>
+          <a href="#order" onclick="selectArt('«Алмалар» («Этножемиштер»)')" class="btn btn-primary btn-sm">Заказать / Купить</a>
         </div>
       </div>
 
@@ -453,20 +512,20 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Текстурный песок</span>
-            <img id="art-img-7" src="silkroad-day.jpg" alt="Шелковый путь" class="art-img">
+            <img id="art-img-7" src="silkroad-day.jpg" alt="Шелковый путь под сиянием полумесяца" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(7, 'silkroad-day.jpg', this)"><img src="silkroad-day.jpg"><span class="thumb-label">День</span></div>
-            <div class="thumb-item" onclick="switchView(7, 'silkroad-night.jpg', this)"><img src="silkroad-night.jpg"><span class="thumb-label">Ночь</span></div>
-            <div class="thumb-item" onclick="switchView(7, 'silkroad-relief.jpg', this)"><img src="silkroad-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(7, 'silkroad-interior.jpg', this)"><img src="silkroad-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(7, 'silkroad-day.jpg', this)"><img src="silkroad-day.jpg" alt="Шелковый путь день"><span class="thumb-label">День</span></div>
+            <div class="thumb-item" onclick="switchView(7, 'silkroad-night.jpg', this)"><img src="silkroad-night.jpg" alt="Шелковый путь ночь"><span class="thumb-label">Ночь</span></div>
+            <div class="thumb-item" onclick="switchView(7, 'silkroad-relief.jpg', this)"><img src="silkroad-relief.jpg" alt="Шелковый путь рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(7, 'silkroad-interior.jpg', this)"><img src="silkroad-interior.jpg" alt="Шелковый путь интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">7. «Шелковый путь под сиянием полумесяца»</h3>
           <div class="art-meta">Холст · Акрил, текстурный песок</div>
           <p class="art-desc">Караван, идущий сквозь золотые барханы. Главное волшебство раскрывается в темноте!</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать / Купить</a>
+          <a href="#order" onclick="selectArt('«Шелковый путь под сиянием полумесяца»')" class="btn btn-primary btn-sm">Заказать / Купить</a>
         </div>
       </div>
 
@@ -475,20 +534,20 @@
         <div>
           <div class="art-img-box">
             <span class="art-badge">Светится зелёным</span>
-            <img id="art-img-8" src="zakat-day.jpg" alt="Закат" class="art-img">
+            <img id="art-img-8" src="zakat-day.jpg" alt="Закат / Душа кочевника" class="art-img">
           </div>
           <div class="art-thumbs">
-            <div class="thumb-item active" onclick="switchView(8, 'zakat-day.jpg', this)"><img src="zakat-day.jpg"><span class="thumb-label">День</span></div>
-            <div class="thumb-item" onclick="switchView(8, 'zakat-night.jpg', this)"><img src="zakat-night.jpg"><span class="thumb-label">Ночь</span></div>
-            <div class="thumb-item" onclick="switchView(8, 'zakat-relief.jpg', this)"><img src="zakat-relief.jpg"><span class="thumb-label">Рельеф</span></div>
-            <div class="thumb-item" onclick="switchView(8, 'zakat-interior.jpg', this)"><img src="zakat-interior.jpg"><span class="thumb-label">Интерьер</span></div>
+            <div class="thumb-item active" onclick="switchView(8, 'zakat-day.jpg', this)"><img src="zakat-day.jpg" alt="Закат день"><span class="thumb-label">День</span></div>
+            <div class="thumb-item" onclick="switchView(8, 'zakat-night.jpg', this)"><img src="zakat-night.jpg" alt="Закат ночь"><span class="thumb-label">Ночь</span></div>
+            <div class="thumb-item" onclick="switchView(8, 'zakat-relief.jpg', this)"><img src="zakat-relief.jpg" alt="Закат рельеф"><span class="thumb-label">Рельеф</span></div>
+            <div class="thumb-item" onclick="switchView(8, 'zakat-interior.jpg', this)"><img src="zakat-interior.jpg" alt="Закат интерьер"><span class="thumb-label">Интерьер</span></div>
           </div>
           <h3 class="art-title">8. «Закат / Душа кочевника»</h3>
           <div class="art-meta">Холст 60×80 см · Частная коллекция</div>
           <p class="art-desc">Абсолютный триумф монументальной живописи и современных технологий.</p>
         </div>
         <div class="art-footer">
-          <a href="#order" class="btn btn-primary btn-sm">Заказать похожую</a>
+          <a href="#order" onclick="selectArt('«Закат / Душа кочевника»')" class="btn btn-primary btn-sm">Заказать похожую</a>
         </div>
       </div>
     </div>
@@ -509,17 +568,17 @@
       <div class="portal-card">
         <h3>📚 Авторская книга</h3>
         <p>Увлекательная детская литература, наполненная добром, сказочными образами и глубоким смыслом для всей семьи.</p>
-        <a href="#order" class="btn btn-outline" style="display:inline-block; font-size:13px; padding: 0.8rem 1.5rem;">Узнать больше</a>
+        <a href="#order" onclick="selectArt('Авторская книга')" class="btn btn-outline" style="display:inline-block; font-size:13px; padding: 0.8rem 1.5rem;">Узнать больше</a>
       </div>
       <div class="portal-card">
         <h3>🎨 Цифровые раскраски</h3>
         <p>Тематические сборники антистресс-раскрасок («Котики», «Женская красота») для творчества детей и взрослых.</p>
-        <a href="#order" class="btn btn-outline" style="display:inline-block; font-size:13px; padding: 0.8rem 1.5rem;">Скачать / Download</a>
+        <a href="#order" onclick="selectArt('Цифровые раскраски')" class="btn btn-outline" style="display:inline-block; font-size:13px; padding: 0.8rem 1.5rem;">Скачать / Download</a>
       </div>
       <div class="portal-card">
         <h3>✨ Арт-проекты и мастер-классы</h3>
         <p>Онлайн-сообщество «Нарисуй свою неделю», выездные арт-вечера и регулярные уроки живописи для детей и взрослых.</p>
-        <a href="#order" class="btn btn-outline" style="display:inline-block; font-size:13px; padding: 0.8rem 1.5rem;">Присоединиться</a>
+        <a href="#order" onclick="selectArt('Арт-проекты и мастер-классы')" class="btn btn-outline" style="display:inline-block; font-size:13px; padding: 0.8rem 1.5rem;">Присоединиться</a>
       </div>
     </div>
   </div>
@@ -534,30 +593,38 @@
     </div>
     <div class="order-grid">
       <div class="order-info">
-        <p>Хотите заказать эксклюзивное полотно с учетом вашего интерьера, палитры и личных пожеланий? Напишите мне в WhatsApp или Instagram.</p>
+        <p>Хотите заказать эксклюзивное полотно с учетом вашего интерьера, палитры и личных пожеланий? Напишите мне в WhatsApp или соцсетях.</p>
         <ul class="contact-list">
           <li>
             <div class="contact-icon">📸</div>
-            <div><a href="https://instagram.com/mazitovaart" target="_blank">@mazitovaart</a><br><span style="font-size:0.8rem; color:var(--muted)">Instagram Портфолио</span></div>
+            <div><a href="https://www.instagram.com/mazitovaart" target="_blank" rel="noopener noreferrer">@mazitovaart</a><br><span style="font-size:0.8rem; color:var(--muted)">Instagram Портфолио</span></div>
           </li>
           <li>
             <div class="contact-icon">💬</div>
-            <div><a href="https://wa.me/996709803789" target="_blank">+996 709 803 789</a><br><span style="font-size:0.8rem; color:var(--muted)">WhatsApp (быстрый ответ)</span></div>
+            <div><a href="https://wa.me/996709803789" target="_blank" rel="noopener noreferrer">+996 709 803 789</a><br><span style="font-size:0.8rem; color:var(--muted)">WhatsApp (быстрый ответ)</span></div>
           </li>
         </ul>
+
+        <!-- Кнопки всех соцсетей и галерей в блоке контактов -->
+        <div class="social-bar" aria-label="Социальные сети и галереи">
+          <a href="https://www.instagram.com/mazitovaart" target="_blank" rel="noopener noreferrer" class="social-pill social-pill--light">Instagram</a>
+          <a href="https://www.instagram.com/mazitovaartkids" target="_blank" rel="noopener noreferrer" class="social-pill social-pill--light">Instagram Kids</a>
+          <a href="https://www.youtube.com/@VeronikaMazitova" target="_blank" rel="noopener noreferrer" class="social-pill social-pill--light">YouTube</a>
+          <a href="https://www.saatchiart.com/en-gb/mazitovaart" target="_blank" rel="noopener noreferrer" class="social-pill social-pill--light">Saatchi Art</a>
+        </div>
       </div>
       <div>
         <div class="order-form">
           <div class="field">
-            <label>Ваше имя</label>
+            <label for="fname">Ваше имя</label>
             <input type="text" id="fname" placeholder="Имя...">
           </div>
           <div class="field">
-            <label>Телефон / WhatsApp</label>
+            <label for="fphone">Телефон / WhatsApp</label>
             <input type="text" id="fphone" placeholder="+996 ...">
           </div>
           <div class="field">
-            <label>Ваше сообщение или пожелание</label>
+            <label for="fmsg">Ваше сообщение или пожелание</label>
             <textarea id="fmsg" placeholder="Расскажите, какую картину вы хотите..."></textarea>
           </div>
           <button type="button" class="btn btn-primary" onclick="sendOrder()">Отправить заявку</button>
@@ -569,7 +636,14 @@
 
 <footer>
   <div class="container">
-    <div class="footer-logo">MazitovaArt</div>
+    <div class="footer-logo">Veronika Mazitova | MazitovaArt</div>
+    <div class="social-bar social-bar--center" aria-label="Социальные сети в подвале">
+      <a href="https://www.instagram.com/mazitovaart" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+      <a href="https://www.instagram.com/mazitovaartkids" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram Kids</a>
+      <a href="https://www.youtube.com/@VeronikaMazitova" target="_blank" rel="noopener noreferrer" class="social-pill">YouTube</a>
+      <a href="https://www.saatchiart.com/en-gb/mazitovaart" target="_blank" rel="noopener noreferrer" class="social-pill">Saatchi Art</a>
+      <a href="https://wa.me/996709803789" target="_blank" rel="noopener noreferrer" class="social-pill">WhatsApp</a>
+    </div>
     <div class="footer-links">
       <a href="#manifest">Уникальность</a>
       <a href="#about">Об авторе</a>
@@ -578,11 +652,202 @@
       <a href="#portal">Арт-портал</a>
       <a href="#order">Контакты</a>
     </div>
-    <p class="footer-copy">&copy; 2026 MazitovaArt. Все права защищены. Textured Art & Ethno-symbolism worldwide.</p>
+    <p class="footer-copy">&copy; 2026 Veronika Mazitova | MazitovaArt. Все права защищены. Textured Art &amp; Ethno-symbolism worldwide.</p>
   </div>
 </footer>
 
 <script>
+  let currentLang = 'ru';
+
+  const i18n = {
+    ru: {
+      title: 'Veronika Mazitova | MazitovaArt — Светящиеся картины и этно-живопись',
+      nav: ['Уникальность', 'Об авторе', 'Услуги', 'Галерея', 'Арт-портал', 'Контакты'],
+      heroEyebrow: 'Veronika Mazitova | MazitovaArt · Этно-живопись',
+      heroTitle: 'Картины в <em>этно-стиле</em>, которые оживают ночью',
+      heroSub: 'Авторские рельефные картины и портреты с душой. Глубокий смысловой код, хранящий ценности и наследие Кыргызстана.',
+      ctaGallery: 'Смотреть галерею',
+      ctaOrder: 'Заказать работу',
+      heroTag: 'Главный шедевр',
+      manifestLabel: 'Философия бренда',
+      manifestTitle: 'В чём <em>уникальность</em> работ MazitovaArt?',
+      manifestCards: [
+        { h: '✨ Второе дыхание ночью', p: 'Каждая картина имеет секрет. Днём это глубокая живопись, а ночью — магическое свечение, создающее неповторимую атмосферу в интерьере.' },
+        { h: '🎨 Обвивающий рельеф и объем', p: 'Авторская техника нанесения акриловых красок и текстурной пасты делает полотна осязаемыми, живыми и трёхмерными.' },
+        { h: '🏛 Глубокий смысловой код', p: 'Этно-мотивы, символы и истории хранят ценности и наследие Кыргызстана. Каждая работа создаётся в единственном экземпляре.' }
+      ],
+      aboutLabel: 'Об авторе',
+      aboutTitle: 'Вероника <em>Мазитова</em>',
+      aboutP: 'Я художник, основатель художественной студии <strong>Veronika Mazitova | MazitovaArt</strong> с более чем 20-летним опытом. Моё творчество родилось на стыке культур: <strong>я родилась и выросла в Кыргызстане</strong>, впитывая с детства кыргызский колорит, традиции и историю.',
+      quote: '“Это полотно — не просто изображение, а визуализация первозданной силы, абсолютной свободы и непоколебимого духа.”',
+      servicesLabel: 'Направления студии',
+      servicesTitle: 'Услуги и <em>произведения</em>',
+      services: [
+        { n: 'Этно-живопись', d: 'Авторские рельефные картины с эффектом свечения в темноте и символизмом Центральной Азии.' },
+        { n: 'Портреты с душой', d: 'Индивидуальные живописные и цифровые портреты по вашим фотографиям.' },
+        { n: 'Индивидуальный заказ', d: 'Создание персональной картины под ваши пожелания, размер и интерьер.' }
+      ],
+      galleryLabel: 'Галерея шедевров',
+      galleryTitle: 'Каталог работ и <em>коллекции</em>',
+      gallerySub: 'Нажимайте на миниатюры под картиной («День», «Ночь», «Рельеф», «Интерьер»), чтобы рассмотреть все ракурсы и свечение!',
+      artBtn: 'Заказать / Обсудить',
+      portalLabel: 'Арт-портал и проекты',
+      portalTitle: 'Цифровое творчество и <em>книги</em>',
+      portalSub: 'Авторские книги, антистресс-раскраски и творческие онлайн-проекты.',
+      portalCards: [
+        { h: '📚 Авторская книга', p: 'Увлекательная детская литература, наполненная добром, сказочными образами и глубоким смыслом для всей семьи.', b: 'Узнать больше' },
+        { h: '🎨 Цифровые раскраски', p: 'Тематические сборники антистресс-раскрасок («Котики», «Женская красота») для творчества детей и взрослых.', b: 'Скачать / Download' },
+        { h: '✨ Арт-проекты и мастер-классы', p: 'Онлайн-сообщество «Нарисуй свою неделю», выездные арт-вечера и регулярные уроки живописи для детей и взрослых.', b: 'Присоединиться' }
+      ],
+      orderLabel: 'Индивидуальный заказ',
+      orderTitle: 'Создам персональную картину <em>под ваши пожелания</em>',
+      orderInfo: 'Хотите заказать эксклюзивное полотно с учетом вашего интерьера, палитры и личных пожеланий? Напишите мне в WhatsApp или соцсетях.',
+      labelName: 'Ваше имя',
+      placeholderName: 'Имя...',
+      labelPhone: 'Телефон / WhatsApp',
+      placeholderPhone: '+996 ...',
+      labelMsg: 'Ваше сообщение или пожелание',
+      placeholderMsg: 'Расскажите, какую картину вы хотите...',
+      submitBtn: 'Отправить заявку',
+      selectPrefix: 'Здравствуйте! Меня интересует работа: ',
+      selectSuffix: '. Хотелось бы обсудить детали.',
+      waGreeting: 'Здравствуйте! Меня зовут ',
+      waPhone: '. Телефон: '
+    },
+    en: {
+      title: 'Veronika Mazitova | MazitovaArt — Glow & Textured Ethno Paintings',
+      nav: ['Uniqueness', 'About', 'Services', 'Gallery', 'Art Portal', 'Contact'],
+      heroEyebrow: 'Veronika Mazitova | MazitovaArt · Ethno Art',
+      heroTitle: '<em>Ethno-style</em> paintings that come alive at night',
+      heroSub: 'Original textured relief paintings and soulful portraits. Deep symbolic meaning preserving the heritage of Kyrgyzstan.',
+      ctaGallery: 'Explore Gallery',
+      ctaOrder: 'Commission Art',
+      heroTag: 'Signature Work',
+      manifestLabel: 'Brand Philosophy',
+      manifestTitle: 'What makes MazitovaArt <em>unique</em>?',
+      manifestCards: [
+        { h: '✨ Second Life at Night', p: 'Every piece holds a secret: rich daytime painting by light and a luminous glow at night that transforms your interior.' },
+        { h: '🎨 Sculptural Relief & Texture', p: 'Signature acrylic and modeling-paste techniques give every canvas tactile depth, movement, and three-dimensional presence.' },
+        { h: '🏛 Deep Symbolic Code', p: 'Ethnic motifs, symbols, and stories carry the heritage of Kyrgyzstan. Each original work is created in a single edition.' }
+      ],
+      aboutLabel: 'About the Artist',
+      aboutTitle: 'Veronika <em>Mazitova</em>',
+      aboutP: 'I am a contemporary artist and founder of <strong>Veronika Mazitova | MazitovaArt</strong> with over 20 years of experience. My art was born at the crossroads of cultures: <strong>I was born and raised in Kyrgyzstan</strong>, absorbing its rich traditions, color, and spirit since childhood.',
+      quote: '“This canvas is more than an image — it is a visualization of primal strength, absolute freedom, and an unbreakable spirit.”',
+      servicesLabel: 'Studio Directions',
+      servicesTitle: 'Services & <em>Artworks</em>',
+      services: [
+        { n: 'Ethno Painting', d: 'Original textured relief artworks with glow-in-the-dark pigments and Central Asian symbolism.' },
+        { n: 'Soulful Portraits', d: 'Bespoke painted and digital portraits crafted from your photographs.' },
+        { n: 'Custom Commissions', d: 'Tailored artworks created to match your space, palette, size, and personal story.' }
+      ],
+      galleryLabel: 'Art Gallery',
+      galleryTitle: 'Artwork Catalog & <em>Collections</em>',
+      gallerySub: 'Click the thumbnails below each artwork ("Day", "Night", "Relief", "Interior") to explore angles and nighttime glow!',
+      artBtn: 'Inquire / Commission',
+      portalLabel: 'Art Portal & Projects',
+      portalTitle: 'Digital Art & <em>Books</em>',
+      portalSub: 'Author books, anti-stress coloring collections, and creative online community projects.',
+      portalCards: [
+        { h: '📚 Author Book', p: 'Imaginative children’s storytelling filled with warmth, fairy-tale imagery, and meaningful themes for the whole family.', b: 'Learn More' },
+        { h: '🎨 Digital Coloring Books', p: 'Curated anti-stress coloring collections ("Kitties", "Feminine Beauty") for kids and adults.', b: 'Download / Inquire' },
+        { h: '✨ Art Projects & Workshops', p: 'Online community "Draw Your Week", mobile art events, and regular painting classes.', b: 'Join Now' }
+      ],
+      orderLabel: 'Custom Commission',
+      orderTitle: 'Bespoke artwork <em>tailored to your vision</em>',
+      orderInfo: 'Looking for an original piece suited to your interior, palette, and story? Message me directly on WhatsApp or social media.',
+      labelName: 'Your Name',
+      placeholderName: 'Your name...',
+      labelPhone: 'Phone / WhatsApp',
+      placeholderPhone: '+996 ...',
+      labelMsg: 'Your message or commission details',
+      placeholderMsg: 'Tell me about the artwork you have in mind...',
+      submitBtn: 'Send Inquiry',
+      selectPrefix: 'Hello! I am interested in the artwork: ',
+      selectSuffix: '. I would love to discuss details.',
+      waGreeting: 'Hello! My name is ',
+      waPhone: '. Phone: '
+    }
+  };
+
+  function setLanguage(lang) {
+    currentLang = lang;
+    const t = i18n[lang];
+    if (!t) return;
+
+    document.documentElement.lang = lang;
+    document.title = t.title;
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+
+    const navEls = document.querySelectorAll('.nav-links a');
+    t.nav.forEach((txt, idx) => { if (navEls[idx]) navEls[idx].textContent = txt; });
+
+    const setHtml = (sel, val) => { const el = document.querySelector(sel); if (el) el.innerHTML = val; };
+    const setText = (sel, val) => { const el = document.querySelector(sel); if (el) el.textContent = val; };
+
+    setText('.hero-eyebrow', t.heroEyebrow);
+    setHtml('.hero-title', t.heroTitle);
+    setText('.hero-sub', t.heroSub);
+    setText('.hero-cta .btn-primary', t.ctaGallery);
+    setText('.hero-cta .btn-outline', t.ctaOrder);
+    setText('.hero-tag', t.heroTag);
+
+    setText('#manifest .section-label', t.manifestLabel);
+    setHtml('#manifest .section-title', t.manifestTitle);
+    document.querySelectorAll('#manifest .manifest-card').forEach((card, i) => {
+      if (t.manifestCards[i]) {
+        card.querySelector('h3').textContent = t.manifestCards[i].h;
+        card.querySelector('p').textContent = t.manifestCards[i].p;
+      }
+    });
+
+    setText('#about .section-label', t.aboutLabel);
+    setHtml('#about .section-title', t.aboutTitle);
+    setHtml('#about .about-text > p', t.aboutP);
+    setText('#about .quote-box', t.quote);
+
+    setText('#services .section-label', t.servicesLabel);
+    setHtml('#services .section-title', t.servicesTitle);
+    document.querySelectorAll('#services .service-card').forEach((card, i) => {
+      if (t.services[i]) {
+        card.querySelector('.service-name').textContent = t.services[i].n;
+        card.querySelector('.service-desc').textContent = t.services[i].d;
+      }
+    });
+
+    setText('#gallery .section-label', t.galleryLabel);
+    setHtml('#gallery .section-title', t.galleryTitle);
+    setText('#gallery .container > div > p:last-of-type', t.gallerySub);
+    document.querySelectorAll('#gallery .art-footer .btn').forEach(btn => {
+      btn.textContent = t.artBtn;
+    });
+
+    setText('#portal .section-label', t.portalLabel);
+    setHtml('#portal .section-title', t.portalTitle);
+    setText('#portal .container > div > p:last-of-type', t.portalSub);
+    document.querySelectorAll('#portal .portal-card').forEach((card, i) => {
+      if (t.portalCards[i]) {
+        card.querySelector('h3').textContent = t.portalCards[i].h;
+        card.querySelector('p').textContent = t.portalCards[i].p;
+        card.querySelector('a').textContent = t.portalCards[i].b;
+      }
+    });
+
+    setText('#order .section-label', t.orderLabel);
+    setHtml('#order .section-title', t.orderTitle);
+    setText('#order .order-info > p', t.orderInfo);
+    setText('label[for="fname"]', t.labelName);
+    document.getElementById('fname').placeholder = t.placeholderName;
+    setText('label[for="fphone"]', t.labelPhone);
+    document.getElementById('fphone').placeholder = t.placeholderPhone;
+    setText('label[for="fmsg"]', t.labelMsg);
+    document.getElementById('fmsg').placeholder = t.placeholderMsg;
+    setText('#order .order-form .btn', t.submitBtn);
+  }
+
   // Функция переключения режимов (День / Ночь / Рельеф / Интерьер)
   function switchView(cardIndex, imgFileName, thumbElement) {
     const imgEl = document.getElementById('art-img-' + cardIndex);
@@ -598,20 +863,22 @@
 
   // Функция автозаполнения темы при клике на кнопку «Заказать» у картины
   function selectArt(artName) {
+    const t = i18n[currentLang] || i18n.ru;
     const msgField = document.getElementById('fmsg');
     if (msgField) {
-      msgField.value = "Здравствуйте! Меня интересует работа: " + artName + ". Хотелось бы обсудить детали.";
+      msgField.value = t.selectPrefix + artName + t.selectSuffix;
     }
   }
 
   // Отправка (перевод в WhatsApp)
   function sendOrder() {
+    const t = i18n[currentLang] || i18n.ru;
     const name = document.getElementById('fname').value;
     const phone = document.getElementById('fphone').value;
     const msg = document.getElementById('fmsg').value;
-    const text = "Здравствуйте! Меня зовут " + name + ". Телефон: " + phone + ". " + msg;
+    const text = t.waGreeting + name + t.waPhone + phone + ". " + msg;
     const url = "https://wa.me/996709803789?text=" + encodeURIComponent(text);
-    window.open(url, '_blank');
+    window.open(url, '_blank', 'noopener,noreferrer');
   }
 </script>
 
